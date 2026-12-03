@@ -1,0 +1,15 @@
+# data
+data/raw/*
+data/processed/*
+*.duckdb
+*.duckdb.wal
+*.csv.gz
+*.zip
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
