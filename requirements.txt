@@ -1,0 +1,9 @@
+duckdb>=1.0
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+pymc        # Bayesian partial pooling (notebook 03)
+arviz
