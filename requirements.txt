@@ -1,9 +1,7 @@
 duckdb>=1.0
 pandas>=2.0
 numpy
+scipy
 matplotlib
-seaborn
-scikit-learn
+scikit-learn>=1.4
 jupyter
-pymc        # Bayesian partial pooling (notebook 03)
-arviz
