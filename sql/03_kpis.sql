@@ -48,7 +48,7 @@ ORDER BY risk_rank;
 SELECT
     addr_state,
     COUNT(*)                            AS loans,
-    SUM(is_default)                     AS defaults,
+    CAST(SUM(is_default) AS INTEGER)    AS defaults,
     ROUND(AVG(is_default) * 100, 2)     AS default_rate_pct
 FROM loans
 GROUP BY addr_state
